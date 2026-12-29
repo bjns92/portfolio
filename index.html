@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumit Kumar Baranwal — Applied AI Founder &amp; Product Builder</title>
+  <meta name="description" content="Personal portfolio of Sumit Kumar Baranwal — Founder of RatNawn Tech (RNCalis, Saral Rojgar, RatNawnAI Creative) &amp; TechRelieve, Co-Founder of WorthyLeads. ~9 years in applied AI, ML, computer vision &amp; automation." />
+  <meta property="og:title" content="Sumit Kumar Baranwal — Applied AI Founder &amp; Product Builder" />
+  <meta property="og:description" content="Building practical AI products and marketplaces in Bengaluru. RNCalis · WorthyLeads · Saral Rojgar · RatNawnAI Creative · TechRelieve." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#141416" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Mobile Drawer Button -->
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- Fixed Left Sidebar -->
+  <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+    <div class="sidebar-profile">
+      <div class="avatar-ring">
+        <!-- To use your photo later, place profile-photo.jpg in ./assets/ and swap the div below for:
+             <img src="./assets/profile-photo.jpg" alt="Sumit Kumar Baranwal" class="avatar-img" /> -->
+        <div class="avatar-monogram" aria-label="SKB Monogram">SK<span>B</span></div>
+      </div>
+      <h1 class="sidebar-name">Sumit Kumar Baranwal</h1>
+      <p class="sidebar-role">Founder, RatNawn Tech &amp; TechRelieve<br />Co-Founder, WorthyLeads</p>
+      <div class="sidebar-socials">
+        <a class="social-pill" href="https://www.linkedin.com/in/sumit-kumar-baranwal/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-.98 1.83-2.02 3.77-2.02 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.52c0-1.32-.02-3.01-1.84-3.01-1.84 0-2.12 1.44-2.12 2.91V21h-4V9Z"/></svg>
+        </a>
+        <a class="social-pill" href="https://rncalis.in" target="_blank" rel="noopener noreferrer" aria-label="RNCalis Website">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.93 9h-3.08a15.6 15.6 0 0 0-1.35-5.05A8.03 8.03 0 0 1 18.93 11ZM12 4.04c.96 1.24 1.65 3.63 1.84 6.96h-3.68C10.35 7.67 11.04 5.28 12 4.04ZM5.07 13h3.08a15.6 15.6 0 0 0 1.35 5.05A8.03 8.03 0 0 1 5.07 13Zm3.08-2H5.07a8.03 8.03 0 0 1 4.43-5.05A15.6 15.6 0 0 0 8.15 11Zm3.85 8.96c-.96-1.24-1.65-3.63-1.84-6.96h3.68c-.19 3.33-.88 5.72-1.84 6.96Zm2.5-1.91A15.6 15.6 0 0 0 15.85 13h3.08a8.03 8.03 0 0 1-4.43 5.05Z"/></svg>
+        </a>
+        <a class="social-pill" href="https://www.worthyleads.in" target="_blank" rel="noopener noreferrer" aria-label="WorthyLeads Website">
+          <svg viewBox="0 0 24 24"><path d="M12 2 3 7v6c0 5 3.84 9.74 9 11 5.16-1.26 9-6 9-11V7l-9-5Zm-1.2 14.3L7 12.5l1.4-1.4 2.4 2.4 4.8-4.8L17 10.1l-6.2 6.2Z"/></svg>
+        </a>
+        <a class="social-pill" href="mailto:info@ratnawnai.com" aria-label="Email info@ratnawnai.com">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5.2 8-5.2V7H4Zm16 10V9.7l-7.45 4.84a1 1 0 0 1-1.1 0L4 9.7V17h16Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Section links">
+      <a class="nav-link active" href="#home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+        Home
+      </a>
+      <a class="nav-link" href="#about">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        About &amp; Facts
+      </a>
+      <a class="nav-link" href="#ventures">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+        Ventures &amp; Products
+      </a>
+      <a class="nav-link" href="#insights">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+        Case Insights
+      </a>
+      <a class="nav-link" href="#expertise">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        Core Expertise
+      </a>
+      <a class="nav-link" href="#experience">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        Experience &amp; Education
+      </a>
+      <a class="nav-link" href="#highlights">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        Highlights
+      </a>
+      <a class="nav-link" href="#contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Contact
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a class="sidebar-cta" href="https://calendly.com/ratnawnai/30min" target="_blank" rel="noopener noreferrer">
+        Book a 30-min Call &rarr;
+      </a>
+      <p class="sidebar-copy">&copy; <span id="year">2026</span> Sumit Kumar Baranwal</p>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main" id="main-content">
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div>
+          <div class="hero-badge">
+            <span class="hero-dot"></span>
+            Bengaluru, India &middot; Applied AI &amp; Product Building
+          </div>
+          <h2 class="hero-title">Sumit Kumar Baranwal</h2>
+          <p class="hero-typed-line">
+            <span class="typed-text" id="typedText">Founder, RatNawn Tech &amp; TechRelieve</span><span class="typed-cursor">|</span>
+          </p>
+          <p class="hero-desc">
+            I turn applied AI, voice automation, and software engineering into practical business workflows — from multilingual AI calling and local hiring to verified service marketplaces and generative content pipelines.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ventures">Explore Ventures &rarr;</a>
+            <a class="btn btn-ghost" href="https://calendly.com/ratnawnai/30min" target="_blank" rel="noopener noreferrer">Book a 30-min Call</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/sumit-kumar-baranwal/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+          <div class="hero-companies">
+            <span class="label">Earlier at</span>
+            <strong>Hughes Systique (HSC)</strong>
+            <span>&middot;</span>
+            <strong>Sony India Software Centre</strong>
+            <span>&middot;</span>
+            <strong>Wipro Infotech</strong>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Active ventures snapshot">
+          <div class="hero-card-top">
+            <div class="hero-logo-panel">
+              <img src="./assets/rncalis-logo-original.jpeg" alt="RNCalis official logo" />
+            </div>
+            <div>
+              <h2>Current Focus: RNCalis</h2>
+              <p>A product of RatNawn Tech Private Limited</p>
+            </div>
+          </div>
+          <div class="hero-ventures-mini">
+            <a class="mini-venture" href="#ventures">
+              <div>
+                <strong>RNCalis</strong>
+                <small>AI voice &amp; customer outreach</small>
+              </div>
+              <span class="mini-role">RatNawn Tech</span>
+            </a>
+            <a class="mini-venture" href="#ventures">
+              <div>
+                <strong>WorthyLeads</strong>
+                <small>Verified services marketplace</small>
+              </div>
+              <span class="mini-role">Co-Founder</span>
+            </a>
+            <a class="mini-venture" href="#ventures">
+              <div>
+                <strong>Saral Rojgar</strong>
+                <small>Mobile-first local hiring</small>
+              </div>
+              <span class="mini-role">RatNawn Tech</span>
+            </a>
+            <a class="mini-venture" href="#ventures">
+              <div>
+                <strong>RatNawnAI Creative</strong>
+                <small>Apparel GenAI &amp; reels studio</small>
+              </div>
+              <span class="mini-role">RatNawn Tech</span>
+            </a>
+            <a class="mini-venture" href="#ventures">
+              <div>
+                <strong>TechRelieve</strong>
+                <small>AI consulting &amp; engineering</small>
+              </div>
+              <span class="mini-role">Founder</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT & FACTS -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">About</span>
+          <h2 class="section-title">Building AI around real operating workflows, not just demos.</h2>
+          <p class="section-subtitle">~9 years across AI, machine learning, computer vision, generative AI, and enterprise automation — now focused on shipping products businesses rely on every day.</p>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              I am a Bengaluru-based founder and practical product builder. I founded <strong>RatNawn Tech Private Limited</strong> and <strong>TechRelieve</strong>, and I am a <strong>Co-Founder of WorthyLeads</strong>.
+            </p>
+            <p>
+              At RatNawn Tech, my primary product focus is <strong>RNCalis</strong> — an AI voice and customer outreach platform built for sales and operations teams, especially NBFCs, digital lenders, and loan DSAs. Beyond making calls, RNCalis focuses on capturing both a <strong>call summary AND structured parameters</strong>, plus WhatsApp and email follow-up context, so human teams start their next conversation informed.
+            </p>
+            <p>
+              Across RatNawn Tech, our team also operates <strong>Saral Rojgar</strong> (connecting local employers and workers) and <strong>RatNawnAI Creative</strong> (AI imagery, reels, and catalogue content for apparel brands). Separately, through <strong>TechRelieve</strong>, I lead AI consulting and custom software development. Before building my ventures, I worked on enterprise automation, computer vision, and sports broadcasting technology at <strong>Wipro Infotech</strong>, <strong>Sony India Software Centre</strong>, and <strong>Hughes Systique Corporation (HSC)</strong>.
+            </p>
+            <blockquote class="about-quote">
+              “The value of AI in operations isn’t just making a call or running a demo — it’s turning messy conversations into clean, trustworthy next steps for human teams.”
+            </blockquote>
+          </div>
+
+          <div class="details-card">
+            <h3>Quick Profile</h3>
+            <ul class="detail-list">
+              <li>
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Bengaluru, Karnataka, India</span>
+              </li>
+              <li>
+                <span class="detail-label">Ventures</span>
+                <span class="detail-value">RatNawn Tech &middot; TechRelieve &middot; WorthyLeads</span>
+              </li>
+              <li>
+                <span class="detail-label">Business Email</span>
+                <span class="detail-value">
+                  <a href="mailto:info@ratnawnai.com">info@ratnawnai.com</a>
+                  <button class="copy-mini" type="button" data-copy="info@ratnawnai.com">Copy</button>
+                </span>
+              </li>
+              <li>
+                <span class="detail-label">Phone / WhatsApp</span>
+                <span class="detail-value">
+                  <a href="tel:+919741081717">+91 97410 81717</a>
+                  <button class="copy-mini" type="button" data-copy="+91 97410 81717">Copy</button>
+                </span>
+              </li>
+              <li>
+                <span class="detail-label">Recognition</span>
+                <span class="detail-value">DPIIT Startup India (DIPP229452)</span>
+              </li>
+              <li>
+                <span class="detail-label">Degree</span>
+                <span class="detail-value">B.Tech, WBUT / MAKAUT</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="facts-grid reveal">
+          <div class="fact-card">
+            <div class="fact-number" data-count="9" data-prefix="~" data-suffix="+">~9+</div>
+            <div class="fact-label">Years in Applied AI</div>
+            <div class="fact-sub">ML, CV, GenAI &amp; Automation</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-number" data-count="3">3</div>
+            <div class="fact-label">Active Ventures</div>
+            <div class="fact-sub">RatNawn Tech, TechRelieve &amp; WorthyLeads</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-number" data-count="4" data-suffix="+">4+</div>
+            <div class="fact-label">Live Platforms</div>
+            <div class="fact-sub">RNCalis, WorthyLeads, Saral Rojgar, RatNawnAI</div>
+          </div>
+          <div class="fact-card">
+            <div class="fact-number" data-count="9030" data-suffix="+">9,030+</div>
+            <div class="fact-label">LinkedIn Followers</div>
+            <div class="fact-sub">Sharing practical AI workflow lessons</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTURES & PRODUCTS -->
+    <section class="section section-alt" id="ventures">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Ventures &amp; Products</span>
+          <h2 class="section-title">Products, marketplaces &amp; ventures I build.</h2>
+          <p class="section-subtitle">Each venture addresses a distinct operational gap — clearly keeping product ownership and company boundaries distinct.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter ventures">
+          <button class="filter-btn active" type="button" data-filter="all">All (5)</button>
+          <button class="filter-btn" type="button" data-filter="ratnawn">RatNawn Tech (3)</button>
+          <button class="filter-btn" type="button" data-filter="cofounded">Co-Founded (1)</button>
+          <button class="filter-btn" type="button" data-filter="techrelieve">TechRelieve (1)</button>
+        </div>
+
+        <div class="ventures-grid">
+          <!-- Featured: RNCalis -->
+          <article class="venture-card featured reveal" data-category="ratnawn">
+            <div>
+              <div class="venture-meta" style="margin-bottom:10px;">
+                <span class="pill pill-accent">Flagship Product</span>
+                <span class="pill pill-neutral">RatNawn Tech Pvt. Ltd.</span>
+              </div>
+              <h3 class="venture-title" style="margin-bottom:10px;">RNCalis</h3>
+              <p class="venture-desc" style="margin-bottom:12px;">
+                AI voice and customer outreach platform that turns inbound and outbound enquiries into clear, structured actions for human sales and operations teams — including NBFCs, digital lenders, loan DSAs, real estate, healthcare, and education.
+              </p>
+              <ul class="venture-points" style="margin-bottom:16px;">
+                <li>Inbound &amp; outbound AI voice conversations, including Indian languages</li>
+                <li>Workflow-defined lead qualification + WhatsApp &amp; email follow-ups</li>
+                <li>Call summaries <strong>AND</strong> structured parameters, lead scores, recordings &amp; transcripts in a shared dashboard</li>
+              </ul>
+              <div class="venture-links">
+                <a class="link-btn link-btn-primary" href="https://rncalis.in" target="_blank" rel="noopener noreferrer">Visit rncalis.in &rarr;</a>
+                <a class="link-btn" style="background:rgba(253,248,244,0.1);color:#FDF8F4;border-color:rgba(253,248,244,0.22);" href="https://www.linkedin.com/showcase/rncalis/" target="_blank" rel="noopener noreferrer">LinkedIn Page</a>
+                <button class="link-btn" style="background:transparent;color:#F4A259;border-color:rgba(217,119,6,0.45);" type="button" data-venture="rncalis">Details</button>
+              </div>
+            </div>
+            <div class="venture-featured-visual">
+              <img src="./assets/rncalis-logo-original.jpeg" alt="RNCalis official logo" />
+              <small>Voice conversations &bull; Outreach &bull; Lead intelligence<br />rncalis.in</small>
+            </div>
+          </article>
+
+          <!-- WorthyLeads -->
+          <article class="venture-card reveal" data-category="cofounded">
+            <div class="venture-meta">
+              <span class="pill pill-accent">Co-Founder</span>
+              <span class="pill pill-neutral">Marketplace &middot; India</span>
+            </div>
+            <h3 class="venture-title">WorthyLeads</h3>
+            <p class="venture-desc">
+              A neutral, zero-commission service marketplace where buyers describe a job once and up to 5 checked professionals can call them — covering Accounting, Taxation &amp; Audit (42 services), Compliance &amp; Legal (7), and Home &amp; Building (8).
+            </p>
+            <ul class="venture-points">
+              <li>Free to post requests with WhatsApp-code buyer verification</li>
+              <li>Phone, GSTIN, Udyam &amp; Bar Council verification badges</li>
+              <li>Token-based lead unlocks with public 14-business-day return protection</li>
+            </ul>
+            <div class="venture-links">
+              <a class="link-btn link-btn-primary" href="https://www.worthyleads.in" target="_blank" rel="noopener noreferrer">Visit worthyleads.in &rarr;</a>
+              <a class="link-btn" href="https://www.worthyleads.in/for-professionals" target="_blank" rel="noopener noreferrer">For Professionals</a>
+              <button class="link-btn" type="button" data-venture="worthyleads">Details</button>
+            </div>
+          </article>
+
+          <!-- Saral Rojgar -->
+          <article class="venture-card reveal" data-category="ratnawn">
+            <div class="venture-meta">
+              <span class="pill pill-accent">RatNawn Tech Pvt. Ltd.</span>
+              <span class="pill pill-neutral">Android &amp; iOS</span>
+            </div>
+            <h3 class="venture-title">Saral Rojgar</h3>
+            <p class="venture-desc">
+              Mobile-first local hiring platform designed for everyday India — connecting blue-collar and grey-collar job seekers with small &amp; medium businesses using a simple Hindi-ready, WhatsApp-assisted experience.
+            </p>
+            <ul class="venture-points">
+              <li>2,000+ active workers &amp; 500+ businesses (per saralrojgar.com, Surat 2026)</li>
+              <li>Published on Google Play (1K+ downloads) and Apple App Store</li>
+              <li>Built end-to-end by the RatNawn Tech team</li>
+            </ul>
+            <div class="venture-links">
+              <a class="link-btn link-btn-primary" href="https://saralrojgar.com" target="_blank" rel="noopener noreferrer">Website &rarr;</a>
+              <a class="link-btn" href="https://play.google.com/store/apps/details?id=com.ratnawnai.saralrojgar" target="_blank" rel="noopener noreferrer">Google Play</a>
+              <a class="link-btn" href="https://apps.apple.com/us/app/saral-rojgar/id6779567011" target="_blank" rel="noopener noreferrer">App Store</a>
+            </div>
+          </article>
+
+          <!-- RatNawnAI Creative -->
+          <article class="venture-card reveal" data-category="ratnawn">
+            <div class="venture-meta">
+              <span class="pill pill-accent">RatNawn Tech Pvt. Ltd.</span>
+              <span class="pill pill-neutral">Generative AI</span>
+            </div>
+            <h3 class="venture-title">RatNawnAI Creative</h3>
+            <p class="venture-desc">
+              Generative AI content platform for fashion, apparel, and e-commerce brands — turning basic product images into campaign-ready visuals and short-form video without traditional studio shoots.
+            </p>
+            <ul class="venture-points">
+              <li>AI model photoshoots, lifestyle imagery &amp; background generation</li>
+              <li>AI reels &amp; image-to-video workflows for marketplaces</li>
+              <li>Bulk image processing &amp; catalogue data automation</li>
+            </ul>
+            <div class="venture-links">
+              <a class="link-btn link-btn-primary" href="https://ratnawnai.com" target="_blank" rel="noopener noreferrer">Visit ratnawnai.com &rarr;</a>
+              <a class="link-btn" href="https://play.google.com/store/apps/developer?id=TechRelieve" target="_blank" rel="noopener noreferrer">Play Store Apps</a>
+              <button class="link-btn" type="button" data-venture="ratnawnai">Details</button>
+            </div>
+          </article>
+
+          <!-- TechRelieve -->
+          <article class="venture-card reveal" data-category="techrelieve">
+            <div class="venture-meta">
+              <span class="pill pill-accent">Founder</span>
+              <span class="pill pill-neutral">Separate Business</span>
+            </div>
+            <h3 class="venture-title">TechRelieve</h3>
+            <p class="venture-desc">
+              AI consulting and custom technology development business partnering with startups, SMEs, and enterprises to ship practical AI, automation, and cloud-native software.
+            </p>
+            <ul class="venture-points">
+              <li>Generative AI implementation, RAG apps &amp; workflow automation</li>
+              <li>Custom web, SaaS &amp; mobile application engineering</li>
+              <li>DevOps, cloud deployment &amp; enterprise system integrations</li>
+            </ul>
+            <div class="venture-links">
+              <a class="link-btn link-btn-primary" href="https://techrelieve.ai" target="_blank" rel="noopener noreferrer">Visit techrelieve.ai &rarr;</a>
+              <button class="link-btn" type="button" data-venture="techrelieve">Details</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="entity-strip reveal">
+          <div>
+            <strong>RatNawn Tech Private Limited &middot; Bengaluru, India</strong>
+            <p>CIN: U58200KA2025PTC209380 &nbsp;|&nbsp; GSTIN: 29AAPCR1099C1Z1 &nbsp;|&nbsp; DPIIT Startup India: DIPP229452</p>
+          </div>
+          <a class="btn btn-outline" href="https://ratnawnai.com" target="_blank" rel="noopener noreferrer">Company Website &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE INSIGHTS (replaces Research Papers) -->
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Featured Work &amp; Case Insights</span>
+          <h2 class="section-title">Practical lessons from real AI workflows.</h2>
+          <p class="section-subtitle">Anonymised observations and approved notes from building and refining RNCalis campaigns in the field.</p>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card reveal">
+            <span class="case-index">01 &middot; Data Integrity Edge Case</span>
+            <h3>Catching a 6 PM / “10 AM Today” Contradiction Mid-Call</h3>
+            <p>
+              During a customer’s EMI reminder call at 6 PM, a borrower said they would pay “today at 10 AM.” RNCalis’s internal logic flagged the time contradiction during the call and explicitly asked for clarification.
+            </p>
+            <div class="case-metric">Lesson: Blindly logging a promise-to-pay creates misleading dashboard data.</div>
+            <span class="case-note">Anonymised workflow example &middot; RNCalis</span>
+          </article>
+
+          <article class="case-card reveal">
+            <span class="case-index">02 &middot; Anonymised Campaign Snapshot</span>
+            <h3>December Customer Dashboard (1–11 Dec 2026)</h3>
+            <p>
+              For one customer campaign recorded on RNCalis between 1 and 11 December 2026 inclusive, structured qualification surfaced clear follow-up candidates without forcing teams to replay every full call recording.
+            </p>
+            <div class="case-metric">3,952 conversations &rarr; 74 qualified leads (~2% rounded share)</div>
+            <span class="case-note">Qualification is not equated with closed sales or revenue; results vary by workflow.</span>
+          </article>
+
+          <article class="case-card reveal">
+            <span class="case-index">03 &middot; Outbound Qualification</span>
+            <h3>Working Through Large Loan DSA Databases</h3>
+            <p>
+              Instead of forcing a small telecalling team to spend months dialling dormant contacts — or committing to heavy hiring upfront — outbound AI calls ask workflow-defined questions to separate active enquiries from non-requirements.
+            </p>
+            <div class="case-metric">Output: Summary + structured fields so human closers start prepared.</div>
+            <span class="case-note">Illustrative &amp; campaign workflow &middot; Customer identity kept private</span>
+          </article>
+
+          <article class="case-card reveal">
+            <span class="case-index">04 &middot; Pilot Evaluation Checklist</span>
+            <h3>Five Checks Before Scaling Any Voice AI Pilot</h3>
+            <p>
+              A short demo almost always sounds smooth. Real adoption depends on custom qualification questions, summaries plus structured fields, keeping uncertain answers visible, Indian-language handling on live calls, and connected follow-up context.
+            </p>
+            <div class="case-metric">Shared regularly on LinkedIn for founders, NBFCs &amp; sales ops teams.</div>
+            <span class="case-note">
+              <a href="https://www.linkedin.com/in/sumit-kumar-baranwal/" target="_blank" rel="noopener noreferrer">Read posts on LinkedIn &rarr;</a>
+            </span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE EXPERTISE -->
+    <section class="section section-dark" id="expertise">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Core Expertise</span>
+          <h2 class="section-title">From applied ML research to production systems.</h2>
+          <p class="section-subtitle">Hands-on across model development, voice and agentic AI workflows, full-stack product delivery, and enterprise operations.</p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-card">
+            <h3>AI, Machine Learning &amp; Voice</h3>
+            <div class="tag-cloud">
+              <span class="tag">Generative AI</span>
+              <span class="tag">Voice AI Systems</span>
+              <span class="tag">Agentic Workflows</span>
+              <span class="tag">RAG Applications</span>
+              <span class="tag">Computer Vision</span>
+              <span class="tag">Deep Learning</span>
+              <span class="tag">NLP</span>
+              <span class="tag">YOLO / CNNs</span>
+              <span class="tag">Pose Estimation &amp; Tracking</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Languages &amp; Frameworks</h3>
+            <div class="tag-cloud">
+              <span class="tag">Python</span>
+              <span class="tag">C / C++</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">Keras</span>
+              <span class="tag">Django</span>
+              <span class="tag">Flask</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Data Structures &amp; Algorithms</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Product &amp; Platform Engineering</h3>
+            <div class="tag-cloud">
+              <span class="tag">SaaS Architecture</span>
+              <span class="tag">Web &amp; Mobile Apps</span>
+              <span class="tag">Flutter / Android / iOS</span>
+              <span class="tag">Workflow Automation</span>
+              <span class="tag">API &amp; System Integration</span>
+              <span class="tag">Cloud &amp; DevOps</span>
+              <span class="tag">Structured Data Extraction</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Business Domains</h3>
+            <div class="tag-cloud">
+              <span class="tag">NBFCs &amp; Digital Lending</span>
+              <span class="tag">Loan DSAs &amp; Collections</span>
+              <span class="tag">Sales &amp; Lead Qualification</span>
+              <span class="tag">Verified Service Marketplaces</span>
+              <span class="tag">Local Hiring Platforms</span>
+              <span class="tag">Apparel / E-Commerce GenAI</span>
+              <span class="tag">Sports Broadcasting Tech</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Background</span>
+          <h2 class="section-title">Experience, education &amp; credentials.</h2>
+          <p class="section-subtitle">Nearly a decade progressing from enterprise engineering and deep learning R&amp;D to founding and scaling AI products.</p>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="reveal">
+            <h3 class="timeline-col-title">Professional Experience</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-date">Active Role</span>
+                <h4>Co-Founder</h4>
+                <div class="timeline-org">WorthyLeads &middot; Bengaluru, India</div>
+                <p>Co-building a neutral, zero-commission Indian marketplace connecting buyers with verified professionals across accounting/tax, compliance/legal, and home &amp; building services.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-date">Sep 2025 – Present &middot; Full-time</span>
+                <h4>Founder</h4>
+                <div class="timeline-org">RatNawn Tech Private Limited &middot; Bengaluru, India</div>
+                <p>Leading product strategy, engineering, and delivery across RNCalis (AI voice &amp; outreach platform), Saral Rojgar (local hiring app), and RatNawnAI Creative (apparel GenAI studio).</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-date">Sep 2025 – Present &middot; Full-time</span>
+                <h4>Founder</h4>
+                <div class="timeline-org">TechRelieve &middot; Bengaluru, India</div>
+                <p>Leading AI consulting and custom technology development — GenAI implementation, business workflow automation, web/mobile apps, and enterprise system integration. Separate business from RatNawn Tech.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-date">Jul 2024 – Aug 2025 &middot; 1 yr 2 mos</span>
+                <h4>Principal Engineer</h4>
+                <div class="timeline-org">Hughes Systique Corporation (HSC) &middot; Bengaluru (Hybrid)</div>
+                <p>Worked on enterprise and industry-focused engineering projects including sports broadcasting technology.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-date">Mar 2019 – Jun 2024 &middot; 5 yrs 4 mos</span>
+                <h4>Data Scientist</h4>
+                <div class="timeline-org">Sony India Software Centre &middot; Bengaluru, India</div>
+                <p>Deep learning and computer vision R&amp;D — model design, training, optimization, evaluation, and deployment across production and research workflows.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-date">Dec 2016 – Feb 2019 &middot; 2 yrs 3 mos</span>
+                <h4>Project Engineer</h4>
+                <div class="timeline-org">Wipro Infotech &middot; Bengaluru, India</div>
+                <p>Enterprise automation and data science workflow delivery using Python and deep learning frameworks.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-date">Jun 2015 – Jul 2015 &middot; 2 mos</span>
+                <h4>Software Intern</h4>
+                <div class="timeline-org">ABM Technomatrix Pvt. Ltd. &middot; Kolkata, India</div>
+                <p>Software development using C# (.NET).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="timeline-col-title">Education &amp; Credentials</h3>
+            <div class="cred-stack">
+              <div class="cred-card highlight">
+                <div class="cred-badge">Recognition</div>
+                <h4>DPIIT Startup India Recognised</h4>
+                <p>RatNawn Tech Private Limited<br />Cert No: DIPP229452</p>
+              </div>
+
+              <div class="cred-card">
+                <div class="cred-badge">Education</div>
+                <h4>Bachelor of Technology (B.Tech)</h4>
+                <p>West Bengal University of Technology (WBUT / MAKAUT)</p>
+              </div>
+
+              <div class="cred-card">
+                <div class="cred-badge">Certification &middot; Jun 2018</div>
+                <h4>Python for Data Science and Machine Learning Bootcamp</h4>
+                <p>Udemy &middot; Credential ID: UC-14MJV3PI</p>
+              </div>
+
+              <div class="cred-card">
+                <div class="cred-badge">Certification &middot; Dec 2017</div>
+                <h4>Complete Python Bootcamp</h4>
+                <p>Udemy &middot; Credential ID: UC-D4MU94BJ</p>
+              </div>
+
+              <div class="cred-card">
+                <div class="cred-badge">Certifications &middot; DataCamp</div>
+                <h4>Python for Data Science Series</h4>
+                <p>Intermediate Python (3367439) &middot; Intro to Python (3313235) &middot; Data Science Toolbox Part 1 (3393518)</p>
+              </div>
+
+              <div class="cred-card">
+                <div class="cred-badge">Mentoring</div>
+                <h4>Codementor — Python, ML &amp; Computer Vision</h4>
+                <p><a href="https://www.codementor.io/@er.sba17" target="_blank" rel="noopener noreferrer">codementor.io/@er.sba17 &rarr;</a> (5.0 rating)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="section section-alt" id="highlights">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Highlights</span>
+          <h2 class="section-title">How I approach building products &amp; teams.</h2>
+        </div>
+
+        <div class="highlights-grid reveal">
+          <div class="highlight-card">
+            <div class="highlight-num">01</div>
+            <h3>Applied AI Builder</h3>
+            <p>Focused on turning AI and machine learning research into reliable workflows that teams actually adopt on busy afternoons.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">02</div>
+            <h3>Multi-Venture Founder</h3>
+            <p>Building and operating RNCalis, Saral Rojgar, and RatNawnAI Creative at RatNawn Tech, consulting via TechRelieve, and co-founding WorthyLeads.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">03</div>
+            <h3>Voice AI &amp; Outreach</h3>
+            <p>Designing multilingual calling systems that extract both summaries and structured parameters for clean human follow-up.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">04</div>
+            <h3>Enterprise Engineering Roots</h3>
+            <p>Grounded by nearly nine years across Wipro Infotech, Sony India Software Centre, and Hughes Systique Corporation.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">05</div>
+            <h3>End-to-End Ownership</h3>
+            <p>Involved from problem discovery and system architecture through engineering, live testing, and customer iteration.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-num">06</div>
+            <h3>Honest Data &amp; Trust</h3>
+            <p>Keeping uncertainty visible in AI outputs and designing transparent rules across marketplaces and outreach workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Contact</span>
+          <h2 class="section-title">Let’s talk about a workflow, product, or partnership.</h2>
+          <p class="section-subtitle">Exploring AI voice calling, custom AI engineering, WorthyLeads partnerships, or local hiring? Reach out directly below.</p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <small>Location</small>
+                <strong>Bengaluru, Karnataka, India</strong>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <small>Business Email</small>
+                <a href="mailto:info@ratnawnai.com">info@ratnawnai.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <small>Phone / WhatsApp</small>
+                <a href="tel:+919741081717">+91 97410 81717</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <div>
+                <small>Schedule a Call</small>
+                <a href="https://calendly.com/ratnawnai/30min" target="_blank" rel="noopener noreferrer">calendly.com/ratnawnai/30min &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfName">Your Name</label>
+                <input id="cfName" type="text" placeholder="e.g., Arjun Mehta" required />
+              </div>
+              <div class="form-group">
+                <label for="cfEmail">Your Email</label>
+                <input id="cfEmail" type="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cfSubject">Subject</label>
+              <input id="cfSubject" type="text" placeholder="RNCalis workflow / WorthyLeads / Consulting" />
+            </div>
+            <div class="form-group">
+              <label for="cfMessage">Message</label>
+              <textarea id="cfMessage" rows="4" placeholder="Tell me briefly about your workflow, product, or question..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message &rarr;</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Sumit Kumar Baranwal &middot; Bengaluru, India</span>
+        <div class="footer-links">
+          <a href="https://rncalis.in" target="_blank" rel="noopener noreferrer">RNCalis</a>
+          <a href="https://www.worthyleads.in" target="_blank" rel="noopener noreferrer">WorthyLeads</a>
+          <a href="https://saralrojgar.com" target="_blank" rel="noopener noreferrer">Saral Rojgar</a>
+          <a href="https://ratnawnai.com" target="_blank" rel="noopener noreferrer">RatNawn Tech</a>
+          <a href="https://techrelieve.ai" target="_blank" rel="noopener noreferrer">TechRelieve</a>
+          <a href="https://www.linkedin.com/in/sumit-kumar-baranwal/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Venture Detail Modal -->
+  <div class="modal" id="ventureModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Venture details">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
