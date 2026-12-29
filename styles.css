@@ -1284,6 +1284,46 @@ button {
 }
 
 /* ---------- Highlights ---------- */
+.highlight-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 30px;
+  margin-bottom: 22px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(125deg, #161619 0%, #201A15 100%);
+  border: 1px solid rgba(171, 84, 5, 0.35);
+  color: var(--bg);
+  box-shadow: var(--shadow-md);
+}
+
+.highlight-feature h3 {
+  margin: 0 0 8px;
+  font-size: 1.28rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.28;
+}
+
+.highlight-feature p {
+  margin: 0;
+  max-width: 680px;
+  font-size: 0.92rem;
+  color: rgba(253, 248, 244, 0.78);
+}
+
+.highlight-feature .pill-accent {
+  background: rgba(217, 119, 6, 0.2);
+  color: #F4A259;
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+.highlight-feature .btn {
+  flex-shrink: 0;
+}
+
 .highlights-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1327,16 +1367,13 @@ button {
 
 /* ---------- Contact ---------- */
 .contact-grid {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 28px;
-  align-items: start;
+  display: block;
 }
 
 .contact-cards {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
 }
 
 .contact-item {
@@ -1579,7 +1616,47 @@ button {
   .facts-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .highlights-grid {
+  .highlight-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 30px;
+  margin-bottom: 22px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(125deg, #161619 0%, #201A15 100%);
+  border: 1px solid rgba(171, 84, 5, 0.35);
+  color: var(--bg);
+  box-shadow: var(--shadow-md);
+}
+
+.highlight-feature h3 {
+  margin: 0 0 8px;
+  font-size: 1.28rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.28;
+}
+
+.highlight-feature p {
+  margin: 0;
+  max-width: 680px;
+  font-size: 0.92rem;
+  color: rgba(253, 248, 244, 0.78);
+}
+
+.highlight-feature .pill-accent {
+  background: rgba(217, 119, 6, 0.2);
+  color: #F4A259;
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+.highlight-feature .btn {
+  flex-shrink: 0;
+}
+
+.highlights-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -1615,6 +1692,7 @@ button {
 @media (max-width: 600px) {
   .facts-grid,
   .highlights-grid,
+  .contact-cards,
   .form-row {
     grid-template-columns: 1fr;
   }

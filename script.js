@@ -12,7 +12,7 @@
     "Founder, RatNawn Tech & TechRelieve",
     "Co-Founder, WorthyLeads",
     "Building RNCalis — AI Voice & Outreach",
-    "Applied AI & Product Builder (~9 yrs)"
+    "Applied AI & Product Builder (10+ yrs)"
   ];
 
   if (typedEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -286,29 +286,7 @@
     });
   });
 
-  // 9. Contact Form (Static-Site Mailto Fallback / Ready for Formspree)
-  const form = document.getElementById("contactForm");
-  const statusEl = document.getElementById("formStatus");
-
-  form?.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = document.getElementById("cfName").value.trim();
-    const email = document.getElementById("cfEmail").value.trim();
-    const subject = document.getElementById("cfSubject").value.trim() || "Portfolio Inquiry";
-    const message = document.getElementById("cfMessage").value.trim();
-
-    if (!name || !email || !message) {
-      statusEl.textContent = "Please fill in your name, email, and message.";
-      return;
-    }
-
-    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-    const mailto = `mailto:info@ratnawnai.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    window.location.href = mailto;
-    statusEl.textContent = "Opening your email app with a pre-filled message to info@ratnawnai.com.";
-  });
-
-  // 10. Dynamic Year
+  // 9. Dynamic Year
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 })();

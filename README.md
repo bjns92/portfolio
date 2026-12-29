@@ -4,9 +4,9 @@ Static single-page portfolio built in pure HTML, CSS, and JavaScript (zero build
 
 ## Files
 
-- `index.html` — All sections (Hero, About & Facts, Ventures & Products, Case Insights, Core Expertise, Experience & Education, Highlights, Contact)
+- `index.html` — All sections (Hero, About & Facts, Ventures & Products, Core Expertise, Experience & Education, Highlights, Contact)
 - `styles.css` — Responsive layout, fixed sidebar (with mobile drawer), brand palette, reveal animations
-- `script.js` — Typing tagline, active nav scroll-spy, KPI counters, venture filters, detail modal, copy buttons, contact form (`mailto:` fallback)
+- `script.js` — Typing tagline, active nav scroll-spy, KPI counters, venture filters, detail modal, copy buttons
 - `assets/rncalis-logo-original.jpeg` — Official RNCalis logo (copied verbatim)
 - `assets/favicon.svg` — SKB monogram favicon
 
@@ -42,6 +42,6 @@ Then visit `http://localhost:8000`.
 - **WorthyLeads start date & personal role blurb:** Search `Active Role` in `index.html`.
 - **TechRelieve start year:** Currently reflects LinkedIn (`Sep 2025 – Present · Full-time`). Update to include `Founded 2021` if desired (matches `techrelieve.ai/about-us/`).
 - **Degree branch, college name & graduation year:** Search `WBUT / MAKAUT` in `index.html`.
-- **Contact details:** Currently uses business-safe details (`info@ratnawnai.com`, `+91 97410 81717`, Bengaluru only). Personal phone, birthday, and street/apartment address were intentionally omitted.
+- **Contact details:** Currently uses business-safe details (`sumit@ratnawnai.com`, `+91 97410 81717`, Bengaluru only). Personal phone, birthday, and street/apartment address were intentionally omitted.
 - **Contact Form backend:** Currently opens the visitor's email app via `mailto:`. To receive submissions directly without leaving the page, wire `contactForm` to Formspree or Web3Forms.
 - **Additional metrics/links:** Add `100,000+ calls/month` (from `rncalis.in`), your GitHub profile URL, speaking talks, or specific LinkedIn post links whenever ready.
