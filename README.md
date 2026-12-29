@@ -9,6 +9,8 @@ Static single-page portfolio built in pure HTML, CSS, and JavaScript (zero build
 - `script.js` — Typing tagline, active nav scroll-spy, KPI counters, venture filters, detail modal, copy buttons
 - `assets/rncalis-logo-original.jpeg` — Official RNCalis logo (copied verbatim)
 - `assets/favicon.svg` — SKB monogram favicon
+- `assets/profile-dp.jpg` — Sidebar profile photo (640×640, cropped from EXPO1631.JPG)
+- `assets/portrait-about.jpg` — About section studio portrait (720×900, cropped from EXPO1628.JPG)
 
 ## Local Preview
 
